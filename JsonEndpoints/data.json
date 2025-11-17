@@ -1,0 +1,38 @@
+{
+  "reg_data": [
+    {
+      "id": "1",
+      "name": "kollibright",
+      "email": "kkk@bbc.com",
+      "password": "abcd@1234"
+    },
+    {
+      "id": "2",
+      "name": "pearl",
+      "email": "pearl@bbc.com",
+      "password": "dchsd@1234"
+    },
+    {
+      "id": "3",
+      "name": "kollibright",
+      "email": "kkk@bbc.com"
+    }
+  ],
+  "user_dept": [
+    {
+      "dept_id": "001",
+      "dept_name": "Accounting",
+      "id": "37bc"
+    },
+    {
+      "dept_id": "002",
+      "dept_name": "Banking",
+      "id": "458c"
+    },
+    {
+      "dept_id": "003",
+      "dept_name": "Marking",
+      "id": "a141"
+    }
+  ]
+}
